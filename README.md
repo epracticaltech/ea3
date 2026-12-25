@@ -23,7 +23,18 @@ Desarrollado por **Eliú Martínez**.
 
 ## Video
 
-Presentación del proyecto y demostración del flujo completo: **enlace por agregar**.
+Presentación del proyecto y demostración del flujo completo, 18 minutos: **[ver el video](https://drive.google.com/file/d/1rg4bjc_5oxYuAHySNQa3F0FxZSDP1YHQ/view?usp=sharing)**.
+
+| Minuto | Presentación | Minuto | Demostración |
+|---|---|---|---|
+| 0:00 | Presentación y contexto | 10:00 | Registrar y aprobar un lote |
+| 1:09 | El problema | 11:26 | Asignar una orden |
+| 2:15 | La solución | 12:49 | Trabajo del operador |
+| 3:27 | Cómo se organizó el trabajo | 16:01 | Revisar una diferencia |
+| 4:05 | Arquitectura y ejemplo en el código | 16:38 | Cerrar el lote |
+| 7:21 | La aplicación web | 17:02 | Descargar el respaldo en PDF |
+| 8:13 | Propuesta en la nube | 17:43 | Conclusiones |
+| 8:59 | Pruebas y resultados | | |
 
 ## Por qué no está el código
 
