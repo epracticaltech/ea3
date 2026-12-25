@@ -21,11 +21,14 @@ Desarrollado por **Eliú Martínez**.
 | [Pruebas](docs/pruebas.md) | Equipo técnico | Plan, cobertura y mediciones |
 | [Evolución del proyecto](docs/evolucion.md) | Evaluación | Sprints, historias y avance del desarrollo |
 
+## Video
+
+Presentación del proyecto y demostración del flujo completo: **enlace por agregar**.
+
 ## Por qué no está el código
 
-El código pertenece a la empresa donde se realizó la práctica y es parte de un producto que seguirá en desarrollo. Por eso
-este repositorio reúne solo la documentación, situación que fue conversada con el docente. El código y el sistema en
-funcionamiento se muestran en el video de la entrega.
+El código pertenece a la empresa donde se realizó la práctica y es parte de un producto que seguirá en desarrollo, por lo que
+no puede publicarse. Este repositorio reúne la documentación, y el sistema en funcionamiento se muestra en el video.
 
 ## Qué hace
 
